@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "affiches-intergalactiques",
+  "compatibility_date": "2025-09-02",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "main": "@tanstack/react-start/server-entry",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "affiches_intergalactiques",
+      "database_id": "dbdf8bcd-ef38-49f0-b841-2a41016a8d08",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
